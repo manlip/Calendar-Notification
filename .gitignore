@@ -1,0 +1,29 @@
+# IDE
+.vscode/
+.idea/
+.mvn/
+
+# Java build artifacts
+target/
+**/target/
+bin/
+out/
+
+# Node.js dependencies
+node/
+node_modules/
+npm-debug.log*
+
+# Logs
+*.log
+
+
+#  
+.github/
+calendar-service/API_TEST_REQUESTS.md
+calendar-service/CLEAN_CODE_REPORT.md
+calendar-service/DDD_REPORT.md
+calendar-service/TEST_COVERAGE_REPORT.md
+calendar-service/TEST_RESULTS.md
+calendar-service/TEST_SUMMARY.md
+calendar-service/__README.md

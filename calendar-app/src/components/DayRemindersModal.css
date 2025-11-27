@@ -1,0 +1,93 @@
+.day-reminders-modal .modal-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.day-reminders-modal .modal-header .btn-close {
+  filter: brightness(0) invert(1);
+}
+
+.day-reminders-modal .modal-title {
+  font-weight: 600;
+}
+
+.day-reminders-modal .no-reminders {
+  text-align: center;
+  padding: 2rem;
+}
+
+.day-reminders-modal .reminders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.day-reminders-modal .reminder-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  background: linear-gradient(135deg, #f8f9fc 0%, #f1f5f9 100%);
+  border-radius: 8px;
+  border-left: 3px solid #667eea;
+}
+
+.day-reminders-modal .delete-btn {
+  width: 28px;
+  height: 28px;
+  border: none;
+  background: #fee2e2;
+  color: #dc2626;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 700;
+  flex-shrink: 0;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.day-reminders-modal .delete-btn:hover {
+  background: #dc2626;
+  color: white;
+  transform: scale(1.1);
+}
+
+.day-reminders-modal .reminder-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  cursor: pointer;
+  min-width: 0;
+}
+
+.day-reminders-modal .reminder-content:hover {
+  opacity: 0.8;
+}
+
+.day-reminders-modal .reminder-time {
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: #667eea;
+}
+
+.day-reminders-modal .reminder-note {
+  color: #374151;
+  font-size: 0.95rem;
+  word-wrap: break-word;
+}
+
+.day-reminders-modal .btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+}
+
+.day-reminders-modal .btn-primary:hover {
+  background: linear-gradient(135deg, #5a6fd6 0%, #6a4190 100%);
+}
+

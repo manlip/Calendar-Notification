@@ -1,0 +1,41 @@
+.reminder-modal .modal-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.reminder-modal .modal-header .btn-close {
+  filter: brightness(0) invert(1);
+}
+
+.reminder-modal .modal-title {
+  font-weight: 600;
+}
+
+.reminder-modal .form-label {
+  font-weight: 500;
+  color: #374151;
+}
+
+.reminder-modal .form-control:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+.reminder-modal textarea.form-control {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.reminder-modal .btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+}
+
+.reminder-modal .btn-primary:hover {
+  background: linear-gradient(135deg, #5a6fd6 0%, #6a4190 100%);
+}
+
+.reminder-modal .btn-primary:disabled {
+  background: #94a3b8;
+}
+
